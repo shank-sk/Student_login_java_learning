@@ -1,0 +1,6 @@
+controller\LoginServlet.class
+controller\LogoutServlet.class
+dao\UserDAO.class
+util\DBConnection.class
+controller\RegisterServlet.class
+model\User.class
